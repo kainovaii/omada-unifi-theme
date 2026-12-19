@@ -1,0 +1,286 @@
+/* ==========================================================================
+   UNIFI NETWORK DARK THEME FOR TP-LINK OMADA SDN v6.x
+   Target path: /opt/tplink/EAPController/lib/omada-web-*-local.jar -> /static/unifi.css
+   ========================================================================== */
+
+:root.dark,
+html.dark,
+body.dark,
+.dark {
+  /* UniFi Network Dark Palette */
+  --uf-bg-main: #0b111e;
+  --uf-bg-nav: #080d17;
+  --uf-bg-card: #151c2c;
+  --uf-bg-elevated: #1c2539;
+  --uf-bg-hover: #212c42;
+  --uf-bg-input: #0e1422;
+  --uf-border: #253047;
+  --uf-blue: #006fff;
+  --uf-blue-hover: #2684ff;
+  --uf-blue-pale: rgba(0, 111, 255, 0.16);
+  --uf-blue-pale-24: rgba(0, 111, 255, 0.24);
+  --uf-green: #00d084;
+  --uf-amber: #ffaa00;
+  --uf-red: #ff4d4f;
+  --uf-text-1: #f1f5f9;
+  --uf-text-2: #94a3b8;
+  --uf-text-3: #64748b;
+
+  /* 1. Primary Accent & Shades (Replaces TP-Link Green with UniFi Blue) */
+  --s-color-theme-main-deep: var(--uf-blue) !important;
+  --s-color-theme-main-deep-hover: var(--uf-blue-hover) !important;
+  --s-color-theme-main-pale: var(--uf-blue) !important;
+  --s-color-theme-main-pale-hover: var(--uf-blue-hover) !important;
+  --s-color-theme-main-deep-opacity08: rgba(0, 111, 255, 0.08) !important;
+  --s-color-theme-main-deep-opacity10: rgba(0, 111, 255, 0.10) !important;
+  --s-color-theme-main-deep-opacity12: rgba(0, 111, 255, 0.12) !important;
+  --s-color-theme-main-deep-opacity30: rgba(0, 111, 255, 0.30) !important;
+  --s-color-theme-main-pale-opacity4: rgba(0, 111, 255, 0.04) !important;
+  --s-color-theme-main-pale-opacity12: var(--uf-blue-pale) !important;
+  --s-color-theme-main-pale-opacity40: rgba(0, 111, 255, 0.40) !important;
+  --s-color-theme-main-pale-opacity60: rgba(0, 111, 255, 0.60) !important;
+  --s-color-theme-main-linear-gradient: linear-gradient(27deg, #006fff, #2684ff) !important;
+
+  /* 2. Main Backgrounds, Cards, Header & Sidebar */
+  --s-color-background-main: var(--uf-bg-main) !important;
+  --s-color-background-primary: var(--uf-bg-card) !important;
+  --s-color-background-secondary: var(--uf-bg-nav) !important;
+  --s-color-background-tertiary: var(--uf-bg-elevated) !important;
+  --s-color-background-card: var(--uf-bg-card) !important;
+  --s-color-background-header: var(--uf-bg-nav) !important;
+  --s-color-background-header-active: var(--uf-bg-hover) !important;
+  --s-color-background-menu: var(--uf-bg-nav) !important;
+  --s-color-background-side: var(--uf-bg-card) !important;
+  --s-color-background-panel: var(--uf-bg-card) !important;
+  --s-color-top-bar-background: var(--uf-bg-nav) !important;
+  --s-color-top-bar-border: var(--uf-border) !important;
+  --s-color-pop-content-background: var(--uf-bg-elevated) !important;
+  --s-color-pop-content-secondary: var(--uf-bg-hover) !important;
+  --s-color-border-card: var(--uf-border) !important;
+  --s-color-border-primary: var(--uf-border) !important;
+  --s-color-split: var(--uf-border) !important;
+
+  /* 3. Navigation Sidebar & Site Selector */
+  --s-color-menu-background: var(--uf-bg-nav) !important;
+  --s-color-menu-background-selected: var(--uf-blue) !important;
+  --s-color-menu-background-hover: var(--uf-bg-hover) !important;
+  --s-color-menu-l2-background-hover: var(--uf-bg-hover) !important;
+  --s-color-menu-footer-background: var(--uf-bg-nav) !important;
+  --s-color-menu-text-normal: var(--uf-text-2) !important;
+  --s-color-menu-text-selected: #ffffff !important;
+  --s-color-menu-select-background: var(--uf-bg-card) !important;
+  --s-color-menu-select-background-active: var(--uf-blue-pale-24) !important;
+  --s-color-category-item-hover-background: var(--uf-bg-hover) !important;
+  --s-color-sub-category-background: var(--uf-bg-nav) !important;
+
+  /* 4. Typography & Links */
+  --s-color-text-primary: var(--uf-text-1) !important;
+  --s-color-text-secondary: var(--uf-text-2) !important;
+  --s-color-text-tertiary: var(--uf-text-2) !important;
+  --s-color-text-quaternary: var(--uf-text-3) !important;
+  --s-color-text-link: #3b82f6 !important;
+  --s-color-text-link-hover: #60a5fa !important;
+
+  /* 5. Buttons & SVG Icons */
+  --s-color-button-background-primary: var(--uf-blue) !important;
+  --s-color-button-background-primary-hover: var(--uf-blue-hover) !important;
+  --s-color-button-text-primary: #ffffff !important;
+  --s-color-button-background-secondary: var(--uf-bg-elevated) !important;
+  --s-color-button-background-secondary-hover: var(--uf-bg-hover) !important;
+  --s-color-button-background-icon-link: var(--uf-blue) !important;
+  --s-color-button-background-icon-link-hover: var(--uf-blue-hover) !important;
+  --s-color-svg-fill: var(--uf-blue) !important;
+  --s-color-svg-fill-hover: var(--uf-blue-hover) !important;
+
+  /* 6. Inputs & Search Bars */
+  --s-color-input-background: var(--uf-bg-input) !important;
+  --s-color-input-background-in-pop: var(--uf-bg-input) !important;
+  --s-color-input-search-background: var(--uf-bg-input) !important;
+  --s-color-input-search-card-background: var(--uf-bg-input) !important;
+  --s-color-input-table-cell-background: var(--uf-bg-input) !important;
+  --s-color-input-border: var(--uf-border) !important;
+  --s-color-input-border-hover: var(--uf-blue) !important;
+  --s-color-input-border-active: var(--uf-blue) !important;
+  --s-color-input-border-focus: var(--uf-blue) !important;
+  --s-color-input-search-border-hover: var(--uf-blue) !important;
+  --s-color-input-search-border-focus: var(--uf-blue) !important;
+
+  /* 7. Data Tables */
+  --s-color-table-background-primary: var(--uf-bg-card) !important;
+  --s-color-table-background-even: var(--uf-bg-card) !important;
+  --s-color-table-background-odd: var(--uf-bg-card) !important;
+  --s-color-table-background-title: #111726 !important;
+  --s-color-table-background-title-borderless: #111726 !important;
+  --s-color-table-row-background-hover: var(--uf-bg-hover) !important;
+  --s-color-table-row-background-hover-deep: var(--uf-blue-pale-24) !important;
+  --s-color-table-border: var(--uf-border) !important;
+  --s-color-table-batch-bar-background: var(--uf-blue-pale-24) !important;
+  --s-color-table-expand-row-background: var(--uf-bg-elevated) !important;
+
+  /* 8. Tabs, Drawers & Dropdowns */
+  --s-color-tab-basic: var(--uf-text-2) !important;
+  --s-color-tab-hover: var(--uf-text-1) !important;
+  --s-color-tab-active: var(--uf-blue) !important;
+  --s-color-tab-divider: var(--uf-border) !important;
+  --s-color-tab-capsule-background: var(--uf-bg-card) !important;
+  --s-color-tab-capsule-hover-background: var(--uf-bg-hover) !important;
+  --s-color-tab-capsule-active-background: var(--uf-bg-elevated) !important;
+  --s-color-drawer-background: var(--uf-bg-card) !important;
+  --s-color-drawer-background-primary: var(--uf-bg-main) !important;
+  --s-color-drawer-card-background: var(--uf-bg-elevated) !important;
+  --s-color-drawer-menu-background-selected: var(--uf-blue-pale) !important;
+  --s-color-dropdown-background-primary: var(--uf-bg-elevated) !important;
+  --s-color-dropdown-background-hover: var(--uf-bg-hover) !important;
+  --s-color-dropdown-border: var(--uf-border) !important;
+
+  /* 9. Network Topology Map */
+  --s-color-topo-rect-fill: #132544 !important;
+  --s-color-topo-shallow-fill: #111e36 !important;
+  --s-color-topo-shallow-border: #1d4ed8 !important;
+  --s-color-topo-main-ap-stroke: var(--uf-blue) !important;
+  --s-color-topo-collapsed-btn-bg: var(--uf-blue) !important;
+  --s-color-topo-collapsed-btn-bg-hover: var(--uf-blue-hover) !important;
+  --s-color-topo-edge-fiber: #2563eb !important;
+  --s-color-topo-edge-active: var(--uf-blue) !important;
+  --s-color-topo-pop-bg: var(--uf-bg-elevated) !important;
+  --s-color-topo-tooltip-bg: var(--uf-bg-elevated) !important;
+  --s-color-topology-line: var(--uf-blue) !important;
+  --s-color-topology-link-speed-gb10: var(--uf-blue) !important;
+  --s-color-topology-link-speed-gb25: var(--uf-blue-hover) !important;
+  --s-color-topology-link-speed-mbps1000: var(--uf-green) !important;
+
+  /* 10. Statuses, Badges & Scrollbars */
+  --s-color-good-status-color: var(--uf-green) !important;
+  --s-color-connected: var(--uf-green) !important;
+  --s-color-theme-status-success: var(--uf-green) !important;
+  --s-color-theme-status-warn: var(--uf-amber) !important;
+  --s-color-theme-status-error: var(--uf-red) !important;
+  --s-color-tag-background-success-pale: rgba(0, 208, 132, 0.16) !important;
+  --s-color-tag-text-success-pale: var(--uf-green) !important;
+  --s-color-tag-background-theme-pale: var(--uf-blue-pale) !important;
+  --s-color-tag-text-theme-pale: #3b82f6 !important;
+  --s-color-scroll-background-primary: #2b364e !important;
+  --scrollbar-background-primary: #2b364e !important;
+}
+
+/* ==========================================================================
+   STRUCTURAL OVERRIDES & UNIFI POLISH
+   ========================================================================== */
+
+/* Top Header Bar & Centered Title */
+.header,
+header {
+  position: relative !important;
+  background-color: var(--uf-bg-nav) !important;
+  border-bottom: 1px solid var(--uf-border) !important;
+}
+
+.header > div:nth-child(2) svg,
+.header > div:nth-child(2) img,
+[class*="header"] [class*="logo"] {
+  display: none !important;
+}
+
+.header::after {
+  content: "UniFi Network";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  color: var(--uf-text-1);
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  pointer-events: none;
+  z-index: 50;
+}
+
+/* Shift User Avatar Hue from Green to Blue */
+.icon-user,
+[class*="icon-user"] {
+  filter: hue-rotate(70deg) saturate(1.4) !important;
+}
+
+/* Sidebar Navigation */
+.s-menu-item:not(.title) {
+  border-radius: 6px !important;
+  margin: 2px 8px !important;
+}
+
+.s-menu-item:not(.title).active {
+  box-shadow: 0 2px 10px rgba(0, 111, 255, 0.28) !important;
+}
+
+.site-selector .ant-select-selector,
+.customer-container {
+  border: 1px solid var(--uf-border) !important;
+  border-radius: 6px !important;
+}
+
+/* Buttons & Clean Single-Border Inputs */
+.s-button,
+.ant-btn {
+  border-radius: 6px !important;
+}
+
+.ant-input-affix-wrapper,
+.ant-select-selector {
+  background-color: var(--uf-bg-input) !important;
+  border: 1px solid var(--uf-border) !important;
+  border-radius: 6px !important;
+  box-shadow: none !important;
+}
+
+.ant-input-affix-wrapper:hover,
+.ant-input-affix-wrapper-focused,
+.ant-select-focused .ant-select-selector {
+  border-color: var(--uf-blue) !important;
+  box-shadow: 0 0 0 2px rgba(0, 111, 255, 0.18) !important;
+}
+
+.ant-input-affix-wrapper > input.ant-input,
+.ant-input-search input.ant-input {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+/* Uniform Table Header & Borders */
+.ant-table-container {
+  border: 1px solid var(--uf-border) !important;
+  border-radius: 8px !important;
+  overflow: hidden !important;
+}
+
+.ant-table-thead > tr > th,
+.ant-table-thead > tr > th > *,
+.default-header-cell {
+  background-color: #111726 !important;
+}
+
+/* Custom Thin Scrollbars */
+::-webkit-scrollbar,
+.ant-table-content::-webkit-scrollbar,
+.ant-table-body::-webkit-scrollbar {
+  width: 6px !important;
+  height: 6px !important;
+}
+
+::-webkit-scrollbar-track,
+.ant-table-content::-webkit-scrollbar-track,
+.ant-table-body::-webkit-scrollbar-track {
+  background: var(--uf-bg-card) !important;
+}
+
+::-webkit-scrollbar-thumb,
+.ant-table-content::-webkit-scrollbar-thumb,
+.ant-table-body::-webkit-scrollbar-thumb {
+  background: #2b364e !important;
+  border-radius: 3px !important;
+}
+
+::-webkit-scrollbar-thumb:hover,
+.ant-table-content::-webkit-scrollbar-thumb:hover,
+.ant-table-body::-webkit-scrollbar-thumb:hover {
+  background: var(--uf-blue) !important;
+}
