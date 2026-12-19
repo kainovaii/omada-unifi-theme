@@ -10,7 +10,7 @@ A clean CSS theme that brings the **UniFi Network Dark UI** look (`#0b111e` back
 
 1. Place this folder on your controller host (e.g. `/opt/omada-unifi-theme`):
    ```bash
-   git clone https://github.com/<your-username>/<your-repo>.git /opt/omada-unifi-theme
+   git clone https://github.com/kainovaii/Omada-SDN-UniFi-Dark-Theme
    ```
 
 2. Run the patch script (re-run after each Omada update):
